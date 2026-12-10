@@ -1,0 +1,25 @@
+# Quartus Prime generated folders
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+.qsys_edit/
+
+# Quartus temporary, report & personal workspace files
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jdi
+*.done
+*.qws
+*.bak
+
+# ModelSim temporary files
+work/
+transcript
+*.wlf
