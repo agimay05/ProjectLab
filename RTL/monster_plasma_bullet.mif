@@ -1,0 +1,152 @@
+-- Alien plasma bolt: 8 x 16 pixels, row-major (address = y*8+x)
+-- RGB332; FF is the reserved transparent color key.
+DEPTH = 128;
+WIDTH = 8;
+ADDRESS_RADIX = HEX;
+DATA_RADIX = HEX;
+CONTENT BEGIN
+-- FF FF 63 FF FF FF FF FF
+00: FF;
+01: FF;
+02: 63;
+03: FF;
+04: FF;
+05: FF;
+06: FF;
+07: FF;
+-- FF FF A7 17 FF FF FF FF
+08: FF;
+09: FF;
+0A: A7;
+0B: 17;
+0C: FF;
+0D: FF;
+0E: FF;
+0F: FF;
+-- FF 63 A7 1F 63 FF FF FF
+10: FF;
+11: 63;
+12: A7;
+13: 1F;
+14: 63;
+15: FF;
+16: FF;
+17: FF;
+-- FF 63 1F DF A7 FF FF FF
+18: FF;
+19: 63;
+1A: 1F;
+1B: DF;
+1C: A7;
+1D: FF;
+1E: FF;
+1F: FF;
+-- FF FF 1F DF A7 63 FF FF
+20: FF;
+21: FF;
+22: 1F;
+23: DF;
+24: A7;
+25: 63;
+26: FF;
+27: FF;
+-- FF FF 63 1F DF A7 FF FF
+28: FF;
+29: FF;
+2A: 63;
+2B: 1F;
+2C: DF;
+2D: A7;
+2E: FF;
+2F: FF;
+-- FF FF FF 1F DF A7 63 FF
+30: FF;
+31: FF;
+32: FF;
+33: 1F;
+34: DF;
+35: A7;
+36: 63;
+37: FF;
+-- FF FF FF 63 1F DF A7 FF
+38: FF;
+39: FF;
+3A: FF;
+3B: 63;
+3C: 1F;
+3D: DF;
+3E: A7;
+3F: FF;
+-- FF FF 63 1F DF A7 63 FF
+40: FF;
+41: FF;
+42: 63;
+43: 1F;
+44: DF;
+45: A7;
+46: 63;
+47: FF;
+-- FF FF 1F DF A7 63 FF FF
+48: FF;
+49: FF;
+4A: 1F;
+4B: DF;
+4C: A7;
+4D: 63;
+4E: FF;
+4F: FF;
+-- FF 63 1F DF A7 FF FF FF
+50: FF;
+51: 63;
+52: 1F;
+53: DF;
+54: A7;
+55: FF;
+56: FF;
+57: FF;
+-- FF A7 1F DF A7 63 FF FF
+58: FF;
+59: A7;
+5A: 1F;
+5B: DF;
+5C: A7;
+5D: 63;
+5E: FF;
+5F: FF;
+-- FF FF A7 1F DF A7 FF FF
+60: FF;
+61: FF;
+62: A7;
+63: 1F;
+64: DF;
+65: A7;
+66: FF;
+67: FF;
+-- FF FF FF 1F DF A7 FF FF
+68: FF;
+69: FF;
+6A: FF;
+6B: 1F;
+6C: DF;
+6D: A7;
+6E: FF;
+6F: FF;
+-- FF FF FF 63 1F FF FF FF
+70: FF;
+71: FF;
+72: FF;
+73: 63;
+74: 1F;
+75: FF;
+76: FF;
+77: FF;
+-- FF FF FF FF 63 FF FF FF
+78: FF;
+79: FF;
+7A: FF;
+7B: FF;
+7C: 63;
+7D: FF;
+7E: FF;
+7F: FF;
+END;

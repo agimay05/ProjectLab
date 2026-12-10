@@ -1,0 +1,152 @@
+-- Red laser bullet: 8 x 16 pixels, row-major (address = y*8+x)
+-- RGB332; FF is the reserved transparent color key.
+DEPTH = 128;
+WIDTH = 8;
+ADDRESS_RADIX = HEX;
+DATA_RADIX = HEX;
+CONTENT BEGIN
+-- FF FF FF E0 E0 FF FF FF
+-- FF FF E0 E4 E4 E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC EC E0 FF FF
+-- FF FF E0 EC E4 E0 FF FF
+-- FF FF E0 E4 E4 E0 FF FF
+-- FF FF FF E0 E0 FF FF FF
+-- FF FF FF FF FF FF FF FF
+00: FF;
+01: FF;
+02: FF;
+03: E0;
+04: E0;
+05: FF;
+06: FF;
+07: FF;
+08: FF;
+09: FF;
+0A: E0;
+0B: E4;
+0C: E4;
+0D: E0;
+0E: FF;
+0F: FF;
+10: FF;
+11: FF;
+12: E0;
+13: EC;
+14: EC;
+15: E0;
+16: FF;
+17: FF;
+18: FF;
+19: FF;
+1A: E0;
+1B: EC;
+1C: EC;
+1D: E0;
+1E: FF;
+1F: FF;
+20: FF;
+21: FF;
+22: E0;
+23: EC;
+24: EC;
+25: E0;
+26: FF;
+27: FF;
+28: FF;
+29: FF;
+2A: E0;
+2B: EC;
+2C: EC;
+2D: E0;
+2E: FF;
+2F: FF;
+30: FF;
+31: FF;
+32: E0;
+33: EC;
+34: EC;
+35: E0;
+36: FF;
+37: FF;
+38: FF;
+39: FF;
+3A: E0;
+3B: EC;
+3C: EC;
+3D: E0;
+3E: FF;
+3F: FF;
+40: FF;
+41: FF;
+42: E0;
+43: EC;
+44: EC;
+45: E0;
+46: FF;
+47: FF;
+48: FF;
+49: FF;
+4A: E0;
+4B: EC;
+4C: EC;
+4D: E0;
+4E: FF;
+4F: FF;
+50: FF;
+51: FF;
+52: E0;
+53: EC;
+54: EC;
+55: E0;
+56: FF;
+57: FF;
+58: FF;
+59: FF;
+5A: E0;
+5B: EC;
+5C: EC;
+5D: E0;
+5E: FF;
+5F: FF;
+60: FF;
+61: FF;
+62: E0;
+63: EC;
+64: E4;
+65: E0;
+66: FF;
+67: FF;
+68: FF;
+69: FF;
+6A: E0;
+6B: E4;
+6C: E4;
+6D: E0;
+6E: FF;
+6F: FF;
+70: FF;
+71: FF;
+72: FF;
+73: E0;
+74: E0;
+75: FF;
+76: FF;
+77: FF;
+78: FF;
+79: FF;
+7A: FF;
+7B: FF;
+7C: FF;
+7D: FF;
+7E: FF;
+7F: FF;
+END;
